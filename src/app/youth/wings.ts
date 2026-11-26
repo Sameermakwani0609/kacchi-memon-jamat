@@ -17,7 +17,7 @@ export const youthWings = [
       "Organizes volunteering, community activities and opportunities for young members.",
     members: [
       createMember("Avesh Noor", "/avesh-noor-youth.png"),
-      createMember("Sohel Noor"),
+      createMember("Shoeb Noor"),
       createMember("Naved Makwani"),
       createMember("Faizan Noor"),
       createMember("Salman Noor"),
@@ -35,15 +35,15 @@ export const youthWings = [
     members: [
       createMember("Sufiyan Makwani", "/sufiyan-makwani-sport.png"),
       createMember("Saad Tikki", "/saad-tikki-sport.png"),
-      createMember("Sohel Noor"),
+      createMember("Shoeb Noor", "/shoeb-noor-sport.png"),
       createMember("Ameer Makwani"),
-      createMember("Ayan Lakhani"),
-      createMember("Adnan Makwani"),
-      createMember("Sohel Makwani"),
-      createMember("Saad Ladhani"),
+      createMember("Ayan Lakhani", "/ayan-lakhani-sport.png"),
+      createMember("Adnan Makwani", "/adnan-makwani-sport.png"),
+      createMember("Sohel Makwani", "/sohel-makwani-sport.png"),
+      createMember("Saad Ladhani", "/saad-ladhani-sport.png"),
       createMember("Usama Nasir Makwani", "/usama-nasir-makwani-sport.png"),
-      createMember("Usama Amin Makwani"),
-      createMember("Mikdad Tikki"),
+      createMember("Usama Amin Makwani", "/usama-amin-makwani-sport.png"),
+      createMember("Mikdad Tikki", "/mikdad-tikki-sport.png"),
     ],
   },
   {
@@ -53,15 +53,15 @@ export const youthWings = [
     description:
       "Focuses on health awareness, medical assistance and care for community members.",
     members: [
-      createMember("Sameer Tikki"),
+      createMember("Sameer Tikki", "/sameer-tikki-medical.png"),
       createMember("Salman Makwani"),
       createMember("Faizan Noor", "/faizan-noor-medical.png"),
       createMember("Mustafa Noor"),
       createMember("Sufiyan Makwani", "/sufiyan-makwani-sport.png"),
       createMember("Ashfaq Motlani"),
       createMember("Sameer Makwani", "/sameer-makwani-v2.png"),
-      createMember("Sarjil Tikki"),
-      createMember("Yahya Lakadkutta"),
+      createMember("Sarjil Tikki", "/sarjil-tikki-it.png"),
+      createMember("Yahya Lakadkutta", "/yahya-lakadkutta-education.png"),
       createMember("Ahmed Lakadkutta"),
       createMember("Avesh Noor", "/avesh-noor-medical.png"),
       createMember("Ali Makwani", "/ali-makwani-medical.png"),
@@ -75,10 +75,10 @@ export const youthWings = [
       "Supports the community through technology, digital communications and social media.",
     members: [
       createMember("Sameer Makwani", "/sameer-makwani-v2.png"),
-      createMember("Sarjil Tikki"),
+      createMember("Sarjil Tikki", "/sarjil-tikki-it.png"),
       createMember("Ahmed Lakadkutta"),
-      createMember("Sufiyan Makwani"),
-      createMember("Yamin Lakadkutta"),
+      createMember("Sufiyan Makwani", "/sufiyan-makwani-sport.png"),
+      createMember("Yamin Lakadkutta", "/yamin-lakadkutta.png"),
     ],
   },
   {
@@ -88,9 +88,9 @@ export const youthWings = [
     description:
       "Encourages learning through student guidance, mentoring and education activities.",
     members: [
-      createMember("Yamin Lakadkutta"),
+      createMember("Yamin Lakadkutta", "/yamin-lakadkutta.png"),
       createMember("Ahmed Lakadkutta"),
-      createMember("Yahya Lakadkutta"),
+      createMember("Yahya Lakadkutta", "/yahya-lakadkutta-education.png"),
     ],
   },
 ];

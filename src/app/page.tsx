@@ -249,7 +249,8 @@ export default function Home() {
             <div>
               <small>From the white deserts of Kutch to the world</small>
               <h1>
-                <span>Kacchi</span> <span>Memon</span> <span>Jamat</span>
+                <span>Kacchi</span> <span>Memon</span> <span>Jamat</span>{" "}
+                <span className="hero-place">Ner</span>
               </h1>
               <p>
                 One community, one family. We stand together in education,
